@@ -1,0 +1,103 @@
+/* diagram.css - tuned to match your "Entity Relationship Diagram (Updated)" page look */
+
+/* page */
+body {
+  background: #fff;
+  color: #222;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.page {
+  display: block;
+  padding: 18px 28px;
+  box-sizing: border-box;
+}
+
+/* header like your doc "Entity Relationship Diagram (Updated):" */
+.er-header {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 700;
+  text-decoration: underline;
+  margin: 0 0 18px 0;
+  color: #111;
+}
+
+/* svg container */
+.diagram-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+/* keep svg centered and large, like document page */
+svg {
+  display: block;
+  margin: 0 auto;
+  background: #fff;
+  /* restrict width for better print/PDF fit */
+  width: 1024px;
+  height: auto;
+  border: 0;
+}
+
+/* entity title (used inside SVG <text> by class) */
+.entity-title {
+  font-size: 14px !important;
+  font-weight: 800;
+  fill: #111;
+}
+
+/* oval attributes */
+.attr-ellipse {
+  fill: #fff;
+  stroke: #111;
+  stroke-width: 1.4;
+}
+
+/* connector lines style (thinner like doc) */
+.connector {
+  stroke: #111;
+  stroke-width: 1.2;
+  fill: none;
+  marker-end: url(#arrow);
+}
+
+/* attribute text styling inside svg */
+.attr-text {
+  font-size: 12px;
+  fill: #111;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* PK/FK emphasis classes (applied to text elements inside SVG) */
+.attr-pk {
+  font-weight: 700;
+}
+.attr-fk {
+  font-style: italic;
+  text-decoration: underline;
+  fill: #444;
+  font-size: 11px;
+}
+
+/* diamond relation styling used in svg polygon */
+.rel-diamond {
+  fill: #fff;
+  stroke: #111;
+  stroke-width: 1.4;
+}
+
+/* legend text */
+.legend {
+  font-size: 12px;
+  fill: #222;
+}
+
+/* responsive: for small screens scale down */
+@media (max-width: 1100px) {
+  svg { width: 90%; }
+}

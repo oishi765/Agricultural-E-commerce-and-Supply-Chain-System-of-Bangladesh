@@ -1,0 +1,143 @@
+/* cart.css — colorful, modern cart design (replace your old cart.css) */
+
+:root{
+  --accent-green: #0ea46f;
+  --accent-dark: #0b7450;
+  --muted: #7b8a8f;
+  --light-bg: #f7fbfa;
+  --card-bg: #ffffff;
+  --danger: #e74b4b;
+  --soft-red: #fcebea;
+  --soft-green: #e9faf2;
+  --table-head: #0f8a67;
+  --shadow: 0 12px 28px rgba(9,31,25,0.06);
+  --radius: 14px;
+}
+
+/* page wrapper */
+body { background: linear-gradient(180deg, #f4f8f7 0%, #f7fbfa 100%); font-family: "Helvetica Neue", Arial, sans-serif; color:#223; }
+.cart-wrapper{
+  max-width:1150px;
+  margin:34px auto;
+  padding:32px;
+  background:var(--card-bg);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  border: 1px solid rgba(10,10,10,0.02);
+}
+
+/* title */
+.cart-title{
+  text-align:center;
+  font-family: 'Georgia', serif;
+  font-size:32px;
+  margin:0 0 18px;
+  color:#243238;
+}
+
+/* table styles */
+.cart-table{
+  width:100%;
+  border-collapse:collapse;
+  overflow:hidden;
+  border-radius:10px;
+  background:transparent;
+}
+
+/* header row */
+.cart-table thead th{
+  background: linear-gradient(180deg, var(--table-head), var(--accent-dark));
+  color:#fff;
+  padding:14px 18px;
+  text-align:left;
+  font-weight:700;
+  font-size:15px;
+  border: none;
+  position: sticky;
+  top: 0;
+}
+
+/* rows */
+.cart-table tbody tr{
+  background: #fff;
+}
+.cart-table tbody tr + tr td{
+  border-top: 1px solid #f2f4f4;
+}
+
+/* product column: image + name */
+.pinfo{ display:flex; gap:14px; align-items:center; }
+.thumb img{ width:72px; height:72px; object-fit:cover; border-radius:10px; box-shadow: 0 6px 18px rgba(15,20,30,0.06); }
+.ptext{ font-size:16px; color:#1f2b33; }
+
+/* price and totals */
+.price, .total{ color:#155d45; font-weight:600; }
+
+/* quantity cell: nice input with +/- */
+.qty-form{ display:flex; gap:10px; align-items:center; justify-content:center; }
+.qty-btn{
+  width:34px; height:34px; border-radius:50%; border:0; display:inline-flex; align-items:center; justify-content:center;
+  font-size:18px; color:#fff; background:var(--accent-green); box-shadow:0 6px 12px rgba(14,164,111,0.18); cursor:pointer;
+}
+.qty-btn:active{ transform:translateY(1px); }
+.qty-input{
+  width:56px; text-align:center; padding:8px; border-radius:8px; border:1px solid #e6eeea; font-weight:600;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+/* action: remove button */
+.remove-btn{
+  background:transparent;
+  color:var(--danger);
+  border:1px solid rgba(231,75,75,0.18);
+  padding:8px 12px;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:600;
+}
+.remove-btn:hover{
+  background:var(--soft-red);
+}
+
+/* alternate row shading to make it airy */
+.cart-table tbody tr:nth-child(odd){ background: linear-gradient(180deg,#fff,#fbfeff); }
+.cart-table tbody tr:nth-child(even){ background: linear-gradient(180deg,#fcfefe,#f7fbfa); }
+
+/* footer area: grand total and actions */
+.cart-footer{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:20px;
+  padding-top:18px;
+  border-top:3px solid #eaf6f0;
+  gap:20px;
+}
+.continue{ color:#6b2f8e; text-decoration:underline; font-weight:600; }
+.grand{ font-weight:800; font-size:20px; color:var(--danger); }
+.grand span{ color:var(--danger); font-size:20px; margin-left:8px; }
+
+/* checkout CTA */
+.checkout{
+  background: linear-gradient(90deg,#ff7b2e,#ff5a2e);
+  color:#fff;
+  padding:12px 18px;
+  border-radius:10px;
+  text-decoration:none;
+  box-shadow: 0 10px 26px rgba(255,110,50,0.18);
+  font-weight:700;
+}
+
+/* responsive */
+@media (max-width:980px){
+  .product-info .ptext{ font-size:15px; }
+  .cart-wrapper{ padding:22px; }
+  .cart-table thead th{ font-size:13px; padding:10px; }
+  .qty-input{ width:48px; }
+}
+@media (max-width:680px){
+  .cart-table thead th:nth-child(2), .cart-table thead th:nth-child(4){ display:none; } /* optionally hide some cols on very small screens */
+  .price, .total{ display:none; }
+  .cart-table td{ padding:12px 8px; }
+  .cart-footer{ flex-direction:column; align-items:flex-start; gap:12px; }
+}

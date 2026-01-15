@@ -1,0 +1,163 @@
+/* order_history_style.css */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.order-history-container {
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2C7A4B;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Order Card Styling */
+.order-card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 6px solid #2C7A4B;
+}
+
+.order-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.order-id {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.order-date {
+    font-size: 14px;
+    color: #666;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+.info-row:last-child {
+    margin-bottom: 0;
+}
+
+.label {
+    font-weight: 500;
+    color: #555;
+}
+
+.value {
+    color: #333;
+    text-align: right;
+}
+
+.amount {
+    font-weight: 600;
+    color: #2C7A4B;
+}
+
+.card-footer {
+    padding: 15px 25px;
+    background-color: #f8f9fa;
+    text-align: right;
+}
+
+/* Status Badge Styles */
+.status {
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-delivered { background-color: #27ae60; }
+.status-shipped { background-color: #2980b9; }
+.status-confirmed { background-color: #8e44ad; }
+.status-pending { background-color: #f39c12; }
+.status-cancelled { background-color: #c0392b; }
+.status-default { background-color: #7f8c8d; }
+
+/* No Orders Message */
+.no-orders-message {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.no-orders-message h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.browse-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #2C7A4B;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.browse-button:hover {
+    background-color: #225e3a;
+}
+
+/* Footer Navigation */
+.footer-nav {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.back-to-dashboard {
+    text-decoration: none;
+    color: #e74c3c;
+    font-weight: 600;
+    background-color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 1px solid #ffebee;
+    transition: all 0.3s ease;
+}
+
+.back-to-dashboard:hover {
+    background-color: #e74c3c;
+    color: white;
+    border-color: #e74c3c;
+}

@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #8E44AD;    /* Deep Purple */
+    --secondary-color: #9B59B6; /* Lighter Purple */
+    --accent-color: #E91E63;     /* Vibrant Pink */
+    --bg-color: #f4f1f8;         /* Very Light Purple/Grey */
+    --card-bg: #ffffff;
+    --text-dark: #2c3e50;        /* Midnight Blue */
+    --text-light: #888;
+    --shadow-color-purple: rgba(142, 68, 173, 0.15);
+    --shadow-color-pink: rgba(233, 30, 99, 0.15);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 2.5rem;
+    color: var(--text-dark);
+}
+
+header {
+    margin-bottom: 2.5rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+header p {
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    border: 1px solid #eee;
+    box-shadow: 0 10px 30px var(--shadow-color-purple);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px var(--shadow-color-purple);
+}
+
+.card .icon-wrapper {
+    font-size: 2rem;
+    padding: 20px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: linear-gradient(45deg, var(--accent-color), var(--primary-color));
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.card span {
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.table-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.card-header button {
+    background: linear-gradient(45deg, var(--accent-color), var(--primary-color));
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 15px var(--shadow-color-pink);
+    transition: all 0.3s ease;
+}
+
+.card-header button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 7px 20px var(--shadow-color-pink);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    font-weight: 600;
+    color: var(--text-light);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+th, td {
+    padding: 1.2rem 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f5;
+}
+
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: #f9f6fc;
+}
+
+.stock-status {
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.stock-status.ok { background: rgba(39, 174, 96, 0.1); color: #27ae60; }
+.stock-status.low { background: rgba(243, 156, 18, 0.1); color: #f39c12; }
+.stock-status.out { background: rgba(231, 76, 60, 0.1); color: #e74c3c; }
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    margin: 0 4px;
+    border-radius: 50%;
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.2s;
+}
+.action-btn:hover { transform: scale(1.1); }
+.action-btn.edit { background-color: var(--primary-color); }
+.action-btn.delete { background-color: var(--accent-color); }
+
+
+
+/* ============================= */
+/* ====== Header & Logout Button Styles ====== */
+/* ============================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-color);
+    color: #fff;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(233, 30, 99, 0.3);
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(233, 30, 99, 0.4);
+}

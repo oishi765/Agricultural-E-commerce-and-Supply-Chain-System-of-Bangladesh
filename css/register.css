@@ -1,0 +1,40 @@
+/* webapp/css/register.css */
+* { box-sizing:border-box; margin:0; padding:0; }
+html,body { height:100%; font-family:"Poppins", Arial, sans-serif; }
+
+.register-page {
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background-image: url('../images/agri-bg.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding: 36px 12px;
+}
+.register-page::before { content:""; position:absolute; inset:0; background:rgba(6,18,9,0.34); z-index:1; }
+
+.register-card {
+  position:relative; z-index:2; background:rgba(255,255,255,0.98);
+  width:420px; border-radius:12px; padding:30px 36px; box-shadow:0 12px 40px rgba(0,0,0,0.12);
+}
+.register-card h2 { text-align:center; color:#2C7A4B; margin-bottom:18px; font-weight:700; }
+.form-group { margin-bottom:14px; }
+label { display:block; margin-bottom:6px; font-weight:600; color:#333; font-size:14px; }
+input, select { width:100%; padding:10px 12px; border-radius:8px; border:1px solid #e0e0e0; font-size:14px; background:#fff; }
+input:focus, select:focus { outline:none; border-color:#2C7A4B; box-shadow:0 0 0 4px rgba(44,122,75,0.12); }
+button[type="submit"] { width:100%; padding:12px; border-radius:8px; border:none; background:#2C7A4B; color:#fff; font-weight:700; font-size:16px; cursor:pointer; }
+button[type="submit"]:hover { background:#235a36; }
+
+.message { text-align:center; margin-top:14px; padding:10px; border-radius:6px; font-weight:600; }
+.success { color:#156619; background:#e8f5e9; }
+.error { color:#b00020; background:#ffebee; }
+
+.login-link { text-align:center; margin-top:12px; font-size:14px; }
+.login-link a { color:#2C7A4B; text-decoration:none; font-weight:600; }
+
+@media (max-width:520px) {
+  .register-card { width:92%; padding:20px; }
+}

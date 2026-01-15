@@ -1,0 +1,112 @@
+/* buyerProfile.css — gorgeous, elegant profile page */
+
+:root{
+  --bg: #f4fbf9;
+  --card: #ffffff;
+  --accent: #1f7a57;
+  --accent-2: #0ea46f;
+  --muted: #6e7a76;
+  --danger: #ff6b4a;
+  --shadow: 0 18px 40px rgba(17,50,40,0.06);
+  --radius: 14px;
+  --glass: rgba(255,255,255,0.8);
+  --pad: 20px;
+  --font: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+*{ box-sizing:border-box; }
+body{
+  margin:0;
+  font-family: var(--font);
+  background: linear-gradient(180deg,#f7fbfa 0%, #f4fbf9 100%);
+  color:#14322a;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* HERO */
+.profile-hero{
+  max-width:1150px;
+  margin:40px auto 20px;
+  border-radius:12px;
+  background: linear-gradient(180deg, var(--accent), #166c4f);
+  color:#fff;
+  padding:28px 32px;
+  box-shadow: 0 20px 44px rgba(8,50,32,0.12);
+}
+.hero-inner h1{
+  margin:0; font-size:34px; font-weight:800; letter-spacing:0.2px;
+}
+.hero-inner h1 span{ display:inline-block; margin-left:6px; color:#fff; }
+.hero-inner .muted{ margin-top:8px; color:rgba(255,255,255,0.9); opacity:0.95; }
+
+/* LAYOUT */
+.profile-container{
+  max-width:1150px;
+  margin:28px auto 80px;
+  display:grid;
+  grid-template-columns: 360px 1fr;
+  gap:28px;
+  padding:0 12px;
+}
+
+/* LEFT COLUMN */
+.profile-card{
+  background: var(--card);
+  border-radius:var(--radius);
+  padding:22px;
+  box-shadow: var(--shadow);
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+}
+
+.avatar img{
+  width:110px;height:110px;border-radius:12px;object-fit:cover;border:6px solid #fff;
+  box-shadow: 0 8px 20px rgba(16,40,32,0.08);
+}
+.profile-meta .name{ margin:0; font-size:20px; font-weight:800; color:#123a32; }
+.profile-meta .username{ margin:6px 0; color:var(--muted); font-weight:600; }
+.profile-meta .since{ margin:8px 0 12px; color:var(--muted); font-size:13px; }
+.quick-links { display:flex; flex-direction:column; gap:10px; margin-top:8px; }
+.quick-links .btn { padding:10px 14px; border-radius:10px; text-decoration:none; display:inline-block; text-align:center; }
+.btn-light { background:#f7fbf8; border:1px solid #ecf6f2; color:#0f6650; font-weight:700; }
+.btn-outline { background:transparent; border:1px dashed #d9eae2; color:#0f6650; font-weight:700; }
+
+/* small stats row */
+.profile-stats{
+  margin-top:16px;
+  display:flex; gap:12px; justify-content:space-between;
+}
+.stat{ background:var(--card); padding:12px; border-radius:12px; text-align:center; flex:1; box-shadow: 0 10px 26px rgba(10,30,20,0.04); }
+.stat-value{ font-size:20px; font-weight:800; color:var(--accent-2); }
+.stat-label{ color:var(--muted); font-weight:700; margin-top:6px; font-size:13px; }
+
+/* RIGHT COLUMN: info cards */
+.profile-right .info-card{
+  background:var(--card);
+  border-radius:12px;
+  padding:18px;
+  margin-bottom:18px;
+  box-shadow: var(--shadow);
+}
+.profile-right h3, .info-card h3{ margin:0 0 12px 0; color:var(--accent); font-size:20px; font-weight:800; }
+.info-row{ display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #f3f7f5; align-items:center; }
+.info-row .k{ color:var(--muted); font-weight:700; }
+.info-row .v{ color:#123a32; font-weight:700; }
+
+.section-text{ color:var(--muted); line-height:1.6; }
+
+/* ACTIONS */
+.action-row{ margin-top:14px; display:flex; gap:12px; align-items:center; }
+.btn-primary{ background: linear-gradient(90deg,#ff7b2e,#ff5a2e); color:#fff; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:700; box-shadow:0 10px 26px rgba(255,110,50,0.12); }
+.btn-danger{ background:transparent; border:1px solid rgba(255,90,70,0.12); color:var(--danger); padding:8px 12px; border-radius:10px; cursor:pointer; font-weight:700; }
+.btn-primary:hover{ opacity:0.95; transform: translateY(-1px); transition:all .18s ease; }
+
+/* responsive */
+@media(max-width:980px){
+  .profile-container{ grid-template-columns: 1fr; padding:0 18px; }
+  .profile-hero{ margin:20px 12px; }
+  .profile-card{ flex-direction:row; gap:14px; align-items:center; }
+  .avatar img{ width:92px; height:92px; }
+  .hero-inner h1{ font-size:26px; }
+}

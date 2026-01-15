@@ -1,0 +1,145 @@
+/* Gorgeous Product Details Page */
+
+:root{
+  --deep-green: #0d5135;
+  --brand-green: #0ea46f;
+  --light-green: #e9f7f1;
+  --soft-gray: #f4f6f7;
+  --section-line: #d6eee6;
+  --text-muted: #6c7b80;
+  --price-color: #158a4a;
+  --shadow-soft: 0 12px 30px rgba(0,0,0,0.08);
+  --radius: 16px;
+  --font-main: "Segoe UI", sans-serif;
+}
+
+body{
+  background: #f7fafa;
+  font-family: var(--font-main);
+  color: #1f2b33;
+}
+
+.product-details-wrapper{
+  max-width: 1250px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Left Image */
+.product-image{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.product-image img{
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.12);
+  object-fit: cover;
+}
+
+/* Right Section */
+.product-info{
+  flex: 1.2;
+  padding-top: 10px;
+}
+
+.product-title{
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--deep-green);
+  margin-bottom: 10px;
+}
+
+/* Origin / Farmer Info */
+.detail-line{
+  margin: 6px 0;
+  font-size: 17px;
+  color: var(--text-muted);
+}
+.detail-line strong{
+  color: var(--deep-green);
+}
+
+/* Section Heading */
+.section-title{
+  margin-top: 22px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--brand-green);
+  border-left: 5px solid var(--brand-green);
+  padding-left: 12px;
+  margin-bottom: 10px;
+}
+
+/* Description Text */
+.section-text{
+  font-size: 17px;
+  color: #2f3d42;
+  line-height: 1.7;
+}
+
+/* Price */
+.price-block{
+  margin-top: 25px;
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--price-color);
+}
+
+/* Add to Cart row */
+.add-row{
+  margin-top: 25px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.quantity-input{
+  width: 70px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #d5e6df;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Add Button */
+.add-btn{
+  background: linear-gradient(90deg, #ff7b2e, #ff6b1a);
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 8px 22px rgba(255, 120, 40, 0.3);
+}
+.add-btn:hover{
+  opacity: .92;
+}
+
+/* Responsive */
+@media(max-width: 900px){
+  .product-details-wrapper{
+    flex-direction: column;
+    padding: 26px;
+  }
+  .product-title{
+    text-align: center;
+  }
+  .product-image img{
+    max-width: 100%;
+  }
+}

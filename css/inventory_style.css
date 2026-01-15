@@ -1,0 +1,114 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+    --bg-gradient: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    --primary-color: #007bff;
+    --card-bg: #ffffff;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --border-color: #dee2e6;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+    --color-high: #28a745;
+    --color-medium: #ffc107;
+    --color-low: #dc3545;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-image: var(--bg-gradient);
+    color: var(--text-primary);
+    padding: 2.5rem;
+    min-height: 100vh;
+}
+
+.main-container { max-width: 1600px; margin: 0 auto; }
+
+header { text-align: center; margin-bottom: 3rem; }
+.header-icon {
+    display: none; /* Hide for a cleaner look */
+}
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+header p { color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 1.5rem; }
+
+.legend-container { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 1.5rem; }
+.legend-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary); }
+.legend-color { width: 12px; height: 12px; border-radius: 3px; }
+.legend-color.high { background: var(--color-high); }
+.legend-color.medium { background: var(--color-medium); }
+.legend-color.low { background: var(--color-low); }
+
+#live-sim-btn {
+    padding: 0.7rem 1.8rem; background-color: var(--primary-color);
+    color: white; border: none; border-radius: 50px; font-weight: 500;
+    cursor: pointer; transition: all 0.3s ease;
+}
+#live-sim-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0, 123, 255, 0.2); }
+#live-sim-btn.active { background-color: var(--color-low); box-shadow: 0 8px 20px rgba(220, 53, 69, 0.2); }
+
+.summary-dashboard {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem; margin-bottom: 3rem;
+}
+.chart-container, .map-container {
+    background: var(--card-bg); border: 1px solid var(--border-color);
+    border-radius: 12px; padding: 1.5rem; text-align: center;
+    box-shadow: 0 10px 30px var(--shadow-color); animation: fade-in-up 0.6s ease-out forwards;
+}
+.chart-container h3, .map-container h3 { margin-bottom: 1.5rem; font-weight: 500; font-size: 1.1rem; color: var(--text-primary); }
+.map-placeholder {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    height: 100%; min-height: 280px; color: var(--text-secondary);
+}
+.map-placeholder i { font-size: 4rem; opacity: 0.2; }
+
+.product-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 2rem;
+}
+.product-card {
+    background: var(--card-bg); border: 1px solid var(--border-color);
+    border-top: 4px solid var(--primary-color); border-radius: 12px; padding: 1.5rem 2rem;
+    box-shadow: 0 10px 30px var(--shadow-color); transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0; animation: fade-in-up 0.6s ease-out forwards;
+}
+.product-card:hover { transform: translateY(-5px); box-shadow: 0 15px 40px var(--shadow-color); }
+.product-title {
+    font-size: 1.4rem; font-weight: 700; margin-bottom: 1.5rem;
+    padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);
+}
+
+.stock-list { display: flex; flex-direction: column; gap: 0.8rem; }
+.stock-item {
+    display: grid; grid-template-columns: minmax(160px, 1fr) 1fr 40px;
+    align-items: center; gap: 1rem;
+}
+.stock-item.updated { animation: pulse-bg 0.6s ease-out; }
+.warehouse-name { font-size: 0.9rem; color: var(--text-secondary); }
+.progress-container {
+    height: 6px; background-color: #e9ecef; border-radius: 3px; width: 100%;
+}
+.progress-bar { height: 100%; border-radius: 3px; transition: width 0.5s ease; }
+.progress-bar.high { background-color: var(--color-high); }
+.progress-bar.medium { background-color: var(--color-medium); }
+.progress-bar.low { background-color: var(--color-low); }
+.progress-bar.zero { width: 0 !important; }
+
+.quantity-text { font-weight: 500; text-align: right; font-size: 0.9rem; }
+.quantity-text.high { color: var(--color-high); }
+.quantity-text.medium { color: var(--color-medium); }
+.quantity-text.low { color: var(--color-low); }
+.quantity-text.zero { color: #ced4da; }
+
+@keyframes fade-in-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-bg {
+    50% { background-color: rgba(0, 123, 255, 0.05); }
+}

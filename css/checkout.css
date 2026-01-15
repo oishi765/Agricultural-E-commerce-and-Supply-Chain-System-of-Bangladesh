@@ -1,0 +1,245 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+/* ---- Global Styles ---- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%); /* Fresh Green Gradient */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1b5e20; /* Dark Green */
+    margin-top: 0;
+}
+
+/* ---- Layout Wrapper ---- */
+.checkout-wrapper {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.checkout-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.checkout-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.checkout-header p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* ---- Main Content Layout (Grid/Flex) ---- */
+.checkout-content form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.form-column {
+    flex: 2; /* Takes 66% width */
+    min-width: 300px;
+}
+
+.summary-column {
+    flex: 1; /* Takes 33% width */
+    min-width: 300px;
+}
+
+/* ---- Card Design ---- */
+.card-section {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* Soft Shadow */
+    border-top: 4px solid #43a047; /* Green Top Accent */
+    transition: transform 0.3s ease;
+}
+
+.card-section:hover {
+    transform: translateY(-2px);
+}
+
+.card-section h3 {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+}
+
+.icon-left {
+    margin-right: 10px;
+    color: #43a047;
+}
+
+/* ---- Form Elements ---- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fafafa;
+    transition: all 0.3s;
+    font-family: 'Open Sans', sans-serif;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #43a047;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(67, 160, 71, 0.2);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* ---- Payment Details Section ---- */
+.payment-details-section {
+    background-color: #f1f8e9; /* Very light green bg */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px dashed #43a047;
+    margin-top: 15px;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.payment-instruction {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.bank-details-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+    font-size: 0.9rem;
+}
+
+.bank-details-list li {
+    margin-bottom: 5px;
+}
+
+/* ---- Order Summary Section ---- */
+.order-summary {
+    background: linear-gradient(160deg, #ffffff 0%, #f9fbe7 100%);
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 1rem;
+}
+
+.summary-separator {
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1b5e20;
+}
+
+/* ---- Place Order Button ---- */
+.place-order-btn {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(45deg, #2e7d32, #66bb6a);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
+    transition: all 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.place-order-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(46, 125, 50, 0.6);
+    background: linear-gradient(45deg, #1b5e20, #43a047);
+}
+
+.place-order-btn:active {
+    transform: translateY(-1px);
+}
+
+/* ---- Animation ---- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Responsive Design ---- */
+@media (max-width: 768px) {
+    .checkout-content form {
+        flex-direction: column;
+    }
+    
+    .form-column, .summary-column {
+        width: 100%;
+    }
+
+    .checkout-header h1 {
+        font-size: 2rem;
+    }
+}

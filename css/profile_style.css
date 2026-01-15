@@ -1,0 +1,153 @@
+/* profile_style.css */
+
+/* বেসিক স্টাইল এবং ব্যাকগ্রাউন্ড */
+body {
+    font-family: 'Roboto', sans-serif; /* আরও আধুনিক ফন্ট */
+    background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%); /* হালকা এবং এলিগেন্ট গ্রেডিয়েন্ট */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* মূল প্রোফাইল কার্ড */
+.profile-container {
+    background-color: #ffffff;
+    border-radius: 25px; /* আরও গোলাকার কোণা */
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12); /* আরও গভীর ছায়া */
+    width: 100%;
+    max-width: 700px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid #e0e0e0;
+}
+
+.profile-container:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.18);
+}
+
+/* উপরের আকর্ষণীয় হেডার */
+.profile-header {
+    background: linear-gradient(135deg, #09203f 0%, #537895 100%); /* নতুন, আকর্ষণীয় নেভি ব্লু গ্রেডিয়েন্ট */
+    color: white;
+    padding: 50px 30px;
+    position: relative;
+}
+
+.profile-header .avatar {
+    width: 120px;
+    height: 120px;
+    background: white;
+    color: #09203f;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    border: 6px solid rgba(255, 255, 255, 0.3);
+    font-size: 60px; /* বড় অক্ষর */
+    font-family: 'Playfair Display', serif; /* একটি সুন্দর হেডিং ফন্ট */
+}
+
+.profile-header h1 {
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+    font-size: 42px; /* অনেক বড় এবং সুন্দর ফন্ট */
+    font-weight: 700;
+}
+
+.profile-header p {
+    margin: 8px 0 0;
+    font-size: 18px;
+    opacity: 0.8;
+    font-weight: 300;
+}
+
+/* তথ্যের অংশ */
+.profile-details {
+    padding: 40px 50px;
+    text-align: left;
+}
+
+.profile-details h2 {
+    color: #333;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 15px;
+    font-weight: 700;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    font-size: 18px; /* তথ্যের ফন্ট বড় করা হয়েছে */
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.3s ease;
+}
+
+.info-item:hover {
+    background-color: #fafcff; /* হোভার করলে হালকা রঙ হবে */
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item .label {
+    font-weight: 500;
+    color: #555;
+}
+
+.info-item .value {
+    color: #222;
+    font-weight: 400;
+}
+
+/* নিচের ফুটার এবং বাটন */
+.profile-footer {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-top: 1px solid #e9ecef;
+}
+
+.back-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #537895, #09203f);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 50px; /* আধুনিক গোলাকার বাটন */
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.back-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Error Message Display */
+.error-display {
+    padding: 50px;
+    text-align: center;
+}
+.error-display h2 {
+    font-family: 'Playfair Display', serif;
+    color: #c0392b;
+}
+.error-display p {
+    font-size: 18px;
+    color: #555;
+}

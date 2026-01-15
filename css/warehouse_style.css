@@ -1,0 +1,176 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --bg-gradient-start: #0f2027;
+    --bg-gradient-mid: #203a43;
+    --bg-gradient-end: #2c5364;
+    --card-bg: rgba(255, 255, 255, 0.08);
+    --text-primary: #ffffff;
+    --text-secondary: #bdc3c7;
+    --border-color: rgba(255, 255, 255, 0.2);
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    
+    /* Card specific gradients */
+    --card-1-grad: linear-gradient(135deg, #00c6ff, #0072ff);
+    --card-2-grad: linear-gradient(135deg, #f7971e, #ffd200);
+    --card-3-grad: linear-gradient(135deg, #8e2de2, #4a00e0);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, var(--bg-gradient-start), var(--bg-gradient-mid), var(--bg-gradient-end));
+    color: var(--text-primary);
+    padding: 2.5rem;
+    min-height: 100vh;
+}
+
+.main-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+.header-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: var(--text-primary);
+}
+.header-title i {
+    font-size: 2.5rem;
+}
+.header-title h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+.header-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-top: 0.5rem;
+}
+
+/* Summary Cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.card {
+    color: white;
+    border-radius: 15px;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 30px var(--shadow-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px var(--shadow-color);
+}
+.card.card-1 { background: var(--card-1-grad); }
+.card.card-2 { background: var(--card-2-grad); }
+.card.card-3 { background: var(--card-3-grad); }
+
+.card-info p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+.card-info h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.card-icon i {
+    font-size: 3rem;
+    opacity: 0.3;
+}
+
+/* Data Table Styling */
+.data-table-container {
+    background-color: var(--card-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px var(--shadow-color);
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+}
+
+.table-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    color: var(--text-secondary);
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+td {
+    padding: 1.2rem 1rem;
+    color: var(--text-primary);
+    font-size: 1rem;
+    vertical-align: middle;
+}
+
+.cell-icon {
+    margin-right: 0.8rem;
+    color: var(--text-secondary);
+    width: 20px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 1.5rem;
+    }
+    .header-title h1 {
+        font-size: 2rem;
+    }
+}

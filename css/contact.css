@@ -1,0 +1,104 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* General Body Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa; /* Light gray background */
+    color: #333;
+}
+
+/* Main Section Styling */
+.contact-section {
+    padding: 80px 0;
+}
+
+.header-text {
+    margin-bottom: 50px;
+}
+
+.header-text h1 {
+    color: #2e7d32; /* Dark green from theme */
+    font-weight: 700;
+}
+
+/* The main contact card styling */
+.contact-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 35px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid #66bb6a; /* Accent color from theme */
+}
+
+/* Elegant hover effect */
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.profile-icon {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.card-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2c3e50; /* A strong, professional navy color */
+    margin-bottom: 5px;
+}
+
+.card-institution {
+    font-style: italic;
+    color: #7f8c8d; /* Muted gray color */
+    margin-bottom: 20px;
+}
+
+.card-divider {
+    border-top: 1px solid #eee;
+    margin: 0 auto 20px auto;
+    width: 50%;
+}
+
+/* Contact details list */
+.contact-details {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-details li {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center align items */
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.contact-details li i {
+    color: #2e7d32; /* Green icon color */
+    margin-right: 12px;
+    width: 20px; /* To ensure alignment */
+    text-align: center;
+}
+
+.contact-details a {
+    text-decoration: none;
+    color: #34495e; /* Dark blue-gray text for links */
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: #2e7d32; /* Green on hover */
+    text-decoration: underline;
+}
+
+/* Footer styling for this page */
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
